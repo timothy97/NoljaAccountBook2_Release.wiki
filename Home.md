@@ -10,6 +10,8 @@
 
 ## 차례
 
+**사용권:** 등록 성도 150명 이하 무료, 151명 이상 별도 상용 사용권 필요. 같은 기관의 운영 장부에 등록된 성도를 중복 없이 합산합니다. 현재 인원 자동 제한 기능은 없으며, 사용 가능 여부는 약관에 따릅니다. [사용권 전문](https://github.com/timothy97/NoljaAccountBook2_Release/blob/main/LICENSE) · 상용 이용 문의: gps@daum.net.
+
 | 순서 | 안내 | 이런 때 읽으세요 |
 |---|---|---|
 | 1 | [설치와 첫 장부](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/01-Getting-Started) | 설치·첫 실행·기본 화면이 궁금할 때 |

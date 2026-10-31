@@ -14,10 +14,14 @@ Desktop Runtime은 설치 파일에 포함되어 있지 않습니다. .NET SDK�
 
 1. Desktop Runtime 설치를 완료합니다.
 2. 놀자장부 설치 파일을 실행합니다.
-3. 현재 사용자 또는 모든 사용자 설치를 선택하고 위치를 확인합니다. 관리자 승인 창이 표시될 수 있습니다.
+3. 사용권 약관을 읽고 동의한 뒤, 현재 사용자 또는 모든 사용자 설치를 선택하고 위치를 확인합니다. 관리자 승인 창이 표시될 수 있습니다.
 4. 설치를 완료한 뒤 바탕화면이나 시작 메뉴에서 **놀자장부 2026**을 엽니다.
 
 앱을 시작하거나 장부를 읽을 때는 다음 스플래시에서 진행 상태를 안내합니다. 준비가 끝나면 자동으로 닫힙니다.
+
+등록 성도 150명 이하는 무료이며, 151명 이상인 기관은 실제 업무에 사용하기 전에 gps@daum.net으로 별도 상용 사용권을 문의하세요. 현재 버전은 인원을 자동으로 차단하지 않습니다. **도움말 → 프로그램 정보**에서 사용권 전문과 제3자 라이선스를 확인할 수 있습니다.
+
+![프로그램 정보의 사용권 안내](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/15-license.png)
 
 ![시작 스플래시](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/00-splash.png)
 
