@@ -1,0 +1,54 @@
+# 1. 설치와 첫 장부
+
+[매뉴얼 처음](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/Home) · [다음: 장부와 백업](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/02-Books-and-Backup)
+
+## 준비할 것
+
+- Windows x64 컴퓨터
+- **.NET 10 Desktop Runtime x64**: [Microsoft 공식 다운로드](https://dotnet.microsoft.com/ko-kr/download/dotnet/10.0)에서 Desktop Runtime의 Windows x64를 선택합니다.
+- [v1.5.0 설치 파일](https://github.com/timothy97/NoljaAccountBook2_Release/releases/tag/v1.5.0): `NoljaAccountBook2026_Installer.v1.5.0.exe`
+
+Desktop Runtime은 설치 파일에 포함되어 있지 않습니다. .NET SDK가 없는 일반 사용자도 Desktop Runtime으로 실행할 수 있습니다.
+
+## 설치 순서
+
+1. Desktop Runtime 설치를 완료합니다.
+2. 놀자장부 설치 파일을 실행합니다.
+3. 현재 사용자 또는 모든 사용자 설치를 선택하고 위치를 확인합니다. 관리자 승인 창이 표시될 수 있습니다.
+4. 설치를 완료한 뒤 바탕화면이나 시작 메뉴에서 **놀자장부 2026**을 엽니다.
+
+앱을 시작하거나 장부를 읽을 때는 다음 스플래시에서 진행 상태를 안내합니다. 준비가 끝나면 자동으로 닫힙니다.
+
+![시작 스플래시](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/00-splash.png)
+
+## 처음 사용할 때
+
+![첫 실행의 장부 시작 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/01-start.png)
+
+### 새로 시작하기
+
+1. **새 장부 만들기**를 누릅니다.
+2. 장부의 위치·파일 이름과 필요한 암호 옵션을 지정합니다.
+3. 표시 이름과 다음 시작에 사용할 기본 장부 여부를 확인합니다.
+4. 생성 후 연결된 장부의 이름을 왼쪽 위에서 확인합니다.
+
+### 이미 `.nabdb` 장부가 있는 경우
+
+1. **기존 장부 등록**을 누릅니다.
+2. 기존 `.nabdb` 파일을 선택합니다.
+3. 표시 이름·기본 장부·바로 사용할지 여부를 확인합니다.
+4. 등록된 장부를 선택해 **이 장부 사용**을 누릅니다. 암호 장부라면 암호를 입력합니다.
+
+백업 파일만 있다면 **백업에서 새 장부 복원**으로 새 운영 장부를 만듭니다. `.nabx`는 기간 자료 교환 파일이므로 [자료 가져오기](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/02-Books-and-Backup)를 참고하세요.
+
+## 화면 읽는 법
+
+![기본 화면과 업무 메뉴](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/02-income.png)
+
+- **상단 장부 선택기**: 현재 장부를 확인하고 등록된 다른 장부로 전환합니다.
+- **상단 메뉴**: 장부 / 자료 / 설정 / 도움말입니다.
+- **바로가기**: 헌금 입력, 지출 입력, 주일 보고서, 백업 만들기입니다. 창이 좁으면 더보기로 접힙니다.
+- **왼쪽 메뉴**: 입력·조회 / 보고서·증빙 / 기초정보 그룹을 펼쳐 업무를 선택합니다.
+- **하단 상태**: 현재 장부, 업무 화면, 암호·저장 상태와 자동 백업 상태를 확인합니다.
+
+입력 중 화면을 바꾸거나 장부를 닫으면 **반영 / 버리기 / 취소**를 물을 수 있습니다. 반영은 유효한 초안을 저장하고, 버리기는 미반영 입력만 취소하며, 취소는 현재 화면을 유지합니다.
