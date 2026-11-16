@@ -1,4 +1,4 @@
-## 놀자장부 v1.5.0
+## 놀자장부 v1.5.1
 
 - [매뉴얼 처음](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/Home)
 - [1. 설치와 첫 장부](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/01-Getting-Started)
@@ -9,4 +9,4 @@
 - [6. 명단과 기초정보](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/06-Members-and-Categories)
 - [7. 설정·문제 해결](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/07-Settings-and-Troubleshooting)
 
-[설치 파일 다운로드](https://github.com/timothy97/NoljaAccountBook2_Release/releases/tag/v1.5.0)
+[설치 파일 다운로드](https://github.com/timothy97/NoljaAccountBook2_Release/releases/tag/v1.5.1)

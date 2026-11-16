@@ -17,10 +17,10 @@
 3. 신청인을 검색해 선택합니다. 같은 이름은 후보 정보를 확인합니다.
 4. 연간 기부금 합계와 화면 미리보기를 검토합니다.
 5. 필요한 가족 합산과 발행번호 끝 3자리를 확인합니다.
-6. **발행 및 영수증 PDF 저장**을 누르고 저장 위치를 지정합니다.
+6. **영수증 발행·PDF 저장**을 누르고 저장 위치를 지정합니다.
 7. 완료 안내와 **영수증 발행 이력**에서 결과를 확인합니다.
 
-![기부금 영수증과 미리보기](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/07-donation-receipt.png)
+![기부금 영수증과 미리보기](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/07-donation-receipt.png)
 
 연도·신청인 변경은 조회 조건 변경입니다. 미리보기를 보는 것만으로 발행 이력을 만들지는 않습니다. 자료가 바뀌었거나 조회 오류가 있으면 **금액 다시 조회** 후 확인하세요.
 
@@ -35,7 +35,7 @@
 
 ## 발행 이력 확인과 재발행 준비
 
-![영수증 발행 이력](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/08-receipt-history.png)
+![영수증 발행 이력](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/08-receipt-history.png)
 
 1. **보고서·증빙 → 영수증 발행 이력**을 엽니다.
 2. 발행번호·신청인·가족명으로 찾습니다.

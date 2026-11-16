@@ -4,11 +4,11 @@
 
 ## 테마 바꾸기
 
-**설정 → 화면 테마**에서 **밝게 / 어둡게 / 엑셀형**을 선택합니다.
+**설정 → 화면 테마**에서 **밝게 / 어둡게 / 엑셀형**을 선택합니다. 세 테마 모두 청록색 강조색을 사용하며, 선택된 메뉴 아이콘과 실행 버튼을 구분해서 보여 줍니다.
 
-![어두운 테마](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/13-theme-dark.png)
+![어두운 테마](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/13-theme-dark.png)
 
-![Excel 테마](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/13-theme-excel.png)
+![Excel 테마](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/13-theme-excel.png)
 
 ## 장부 암호와 자동 백업
 
@@ -62,3 +62,15 @@
 - 지출 보고서의 계산상 잔액과 실제 통장 잔액은 별도로 대사합니다.
 
 자료 점검이 필요하면 **자료 → 장부 전체 검사**를 사용할 수 있습니다. 진행 상태와 완료 결과를 확인하고, 오류가 있으면 중요한 입력·복원 작업 전에 별도 백업과 원인을 확인하세요.
+
+## 사용자 매뉴얼과 개발 후원
+
+**도움말 → 사용자 매뉴얼 (웹)**을 누르면 기본 브라우저에서 이 위키가 열립니다. 인터넷 연결이 필요하며, 이 메뉴도 즐겨찾기 편집에서 추가할 수 있습니다.
+
+![배포 앱의 도움말 메뉴](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/18-help-menu.png)
+
+제목표시줄 오른쪽의 **하트·개발 후원** 버튼은 프로그램 정보 창을 열고 **계좌복사**에 초점을 맞춥니다. 계좌복사는 은행명 없이 계좌번호만 클립보드에 복사합니다. 오른쪽 QR을 휴대폰 카메라로 스캔하면 송금 서비스로 이동할 수 있습니다.
+
+후원은 전적으로 자율적입니다. **등록 인원과 후원 여부에 관계없이 무료로 사용할 수 있습니다.**
+
+![프로그램 정보와 후원 QR](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/15-about.png)

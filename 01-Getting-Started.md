@@ -6,7 +6,7 @@
 
 - Windows x64 컴퓨터
 - **.NET 10 Desktop Runtime x64**: [Microsoft 공식 다운로드](https://dotnet.microsoft.com/ko-kr/download/dotnet/10.0)에서 Desktop Runtime의 Windows x64를 선택합니다.
-- [v1.5.0 설치 파일](https://github.com/timothy97/NoljaAccountBook2_Release/releases/tag/v1.5.0): `NoljaAccountBook2026_Installer.v1.5.0.exe`
+- [v1.5.1 설치 파일](https://github.com/timothy97/NoljaAccountBook2_Release/releases/tag/v1.5.1): `NoljaAccountBook2026_Installer.v1.5.1.exe`
 
 Desktop Runtime은 설치 파일에 포함되어 있지 않습니다. .NET SDK가 없는 일반 사용자도 Desktop Runtime으로 실행할 수 있습니다.
 
@@ -19,40 +19,50 @@ Desktop Runtime은 설치 파일에 포함되어 있지 않습니다. .NET SDK�
 
 앱을 시작하거나 장부를 읽을 때는 다음 스플래시에서 진행 상태를 안내합니다. 준비가 끝나면 자동으로 닫힙니다.
 
-등록 성도 150명 이하는 무료이며, 151명 이상인 기관은 실제 업무에 사용하기 전에 gps@daum.net으로 별도 상용 사용권을 문의하세요. 현재 버전은 인원을 자동으로 차단하지 않습니다. **도움말 → 프로그램 정보**에서 사용권 전문과 제3자 라이선스를 확인할 수 있습니다.
+등록 인원과 후원 여부에 관계없이 무료로 사용할 수 있습니다. **도움말 → 프로그램 정보**에서 사용권 전문과 제3자 라이선스를 확인할 수 있습니다. 프로그램 안에서 이 매뉴얼을 다시 열려면 **도움말 → 사용자 매뉴얼 (웹)**을 선택하세요. 기본 브라우저가 열리므로 인터넷 연결이 필요합니다.
 
-![프로그램 정보의 사용권 안내](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/15-license.png)
+![프로그램 정보의 사용권 안내](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/15-about.png)
 
-![시작 스플래시](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/00-splash.png)
+![시작 스플래시](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/00-splash.png)
 
 ## 처음 사용할 때
 
-![첫 실행의 장부 시작 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/01-start.png)
+![첫 실행의 장부 시작 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/01-start.png)
 
 ### 새로 시작하기
 
 1. **새 장부 만들기**를 누릅니다.
 2. 장부의 위치·파일 이름과 필요한 암호 옵션을 지정합니다.
-3. 표시 이름과 다음 시작에 사용할 기본 장부 여부를 확인합니다.
-4. 생성 후 연결된 장부의 이름을 왼쪽 위에서 확인합니다.
+3. 표시 이름, 장부 색상과 다음 시작에 사용할 기본 장부 여부를 확인합니다.
+4. 생성 후 연결된 장부의 이름을 제목표시줄과 왼쪽 아래에서 확인합니다.
 
 ### 이미 `.nabdb` 장부가 있는 경우
 
 1. **기존 장부 등록**을 누릅니다.
 2. 기존 `.nabdb` 파일을 선택합니다.
-3. 표시 이름·기본 장부·바로 사용할지 여부를 확인합니다.
+3. 표시 이름·장부 색상·기본 장부·바로 사용할지 여부를 확인합니다.
 4. 등록된 장부를 선택해 **이 장부 사용**을 누릅니다. 암호 장부라면 암호를 입력합니다.
 
 백업 파일만 있다면 **백업에서 새 장부 복원**으로 새 운영 장부를 만듭니다. `.nabx`는 기간 자료 교환 파일이므로 [자료 가져오기](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/02-Books-and-Backup)를 참고하세요.
 
 ## 화면 읽는 법
 
-![기본 화면과 업무 메뉴](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/02-income.png)
+![기본 화면과 업무 메뉴](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/02-income.png)
 
-- **상단 장부 선택기**: 현재 장부를 확인하고 등록된 다른 장부로 전환합니다.
+- **장부 표시**: 제목표시줄에 현재 장부 이름과 지정 색상이 표시됩니다. 장부 전환은 왼쪽 아래 **현재 장부** 영역에서 합니다.
 - **상단 메뉴**: 장부 / 자료 / 설정 / 도움말입니다.
-- **바로가기**: 헌금 입력, 지출 입력, 주일 보고서, 백업 만들기입니다. 창이 좁으면 더보기로 접힙니다.
-- **왼쪽 메뉴**: 입력·조회 / 보고서·증빙 / 기초정보 그룹을 펼쳐 업무를 선택합니다.
+- **즐겨찾기**: 기본은 헌금 입력·조회, 지출 입력·조회, 주일 헌금 보고서 3개입니다. 아이콘에 마우스를 올리면 이름이 보이며, 창이 좁으면 나머지는 **더보기**에 표시됩니다.
+- **왼쪽 메뉴**: 입력·조회 / 보고서·증빙 / 기초정보 그룹에서 업무를 선택합니다. 제목표시줄의 메뉴 펼침·접기 버튼으로 아이콘만 남기거나 다시 펼칠 수 있습니다.
 - **하단 상태**: 현재 장부, 업무 화면, 암호·저장 상태와 자동 백업 상태를 확인합니다.
 
 입력 중 화면을 바꾸거나 장부를 닫으면 **반영 / 버리기 / 취소**를 물을 수 있습니다. 반영은 유효한 초안을 저장하고, 버리기는 미반영 입력만 취소하며, 취소는 현재 화면을 유지합니다.
+
+## 메뉴 접기와 즐겨찾기 편집
+
+제목표시줄에서 **장부 메뉴 왼쪽의 펼침·접기 버튼**을 누르면 왼쪽 메뉴가 아이콘만 남도록 접힙니다. 접힌 아이콘에 마우스를 올리면 메뉴 이름이 표시됩니다.
+
+![왼쪽 메뉴를 접은 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/16-navigation-collapsed.png)
+
+즐겨찾기 옆 **+ (즐겨찾기 편집)**를 누르고 원하는 기능을 체크하면 바로가기로 등록됩니다. 체크를 해제하면 제거됩니다. 등록된 목록의 끌기 손잡이를 드래그하면 순서를 바꿀 수 있고 변경한 순서도 저장됩니다. 키보드로는 등록 항목에서 Alt+위/아래를 사용할 수 있습니다.
+
+![즐겨찾기 추가·제거와 순서 편집](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/17-favorites.png)

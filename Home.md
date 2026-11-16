@@ -1,16 +1,16 @@
-# 놀자장부 2026 v1.5.0 사용자 매뉴얼
+# 놀자장부 2026 v1.5.1 사용자 매뉴얼
 
 헌금과 지출을 기록하고 보고서·영수증을 만드는 순서대로 설명합니다. **처음 사용하는 분은 1장부터**, 이미 장부를 사용하는 분은 원하는 업무로 바로 이동하세요.
 
-**[v1.5.0 설치 파일](https://github.com/timothy97/NoljaAccountBook2_Release/releases/tag/v1.5.0)** · **[기능 소개](https://github.com/timothy97/NoljaAccountBook2_Release)**
+**[v1.5.1 설치 파일](https://github.com/timothy97/NoljaAccountBook2_Release/releases/tag/v1.5.1)** · **[기능 소개](https://github.com/timothy97/NoljaAccountBook2_Release)**
 
-![헌금 입력·조회 전체 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/02-income.png)
+![헌금 입력·조회 전체 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/02-income.png)
 
-모든 캡처는 v1.5.0의 실제 WPF 화면입니다. 설명용 장부의 인물·기관·금액·발행 이력은 가상이며, 실제 사용자 자료를 포함하지 않습니다.
+모든 캡처는 v1.5.1의 실제 WPF 화면입니다. 설명용 장부의 인물·기관·금액·발행 이력은 가상이며, 실제 사용자 자료를 포함하지 않습니다.
 
 ## 차례
 
-**사용권:** 등록 성도 150명 이하 무료, 151명 이상 별도 상용 사용권 필요. 같은 기관의 운영 장부에 등록된 성도를 중복 없이 합산합니다. 현재 인원 자동 제한 기능은 없으며, 사용 가능 여부는 약관에 따릅니다. [사용권 전문](https://github.com/timothy97/NoljaAccountBook2_Release/blob/main/LICENSE) · 상용 이용 문의: gps@daum.net.
+**사용권:** 등록 인원과 후원 여부에 관계없이 무료입니다. 자발적인 후원은 기능 개선과 유지보수에 사용됩니다. [사용권 전문](https://github.com/timothy97/NoljaAccountBook2_Release/blob/main/LICENSE)을 확인하세요.
 
 | 순서 | 안내 | 이런 때 읽으세요 |
 |---|---|---|

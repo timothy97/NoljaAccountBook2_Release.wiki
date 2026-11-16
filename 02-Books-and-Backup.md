@@ -14,16 +14,16 @@
 
 ## 장부를 선택하거나 바꾸기
 
-![현재 장부가 표시된 기본 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/02-income.png)
+![현재 장부가 표시된 기본 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/02-income.png)
 
-1. 왼쪽 위 현재 장부 이름을 누릅니다.
+1. 왼쪽 아래 **현재 장부** 영역을 누릅니다.
 2. 표시 이름이나 파일 경로로 검색합니다.
 3. 사용할 장부를 누릅니다. 암호·미반영 입력 확인이 있으면 처리합니다.
-4. 전환 후 왼쪽 위 장부 이름을 다시 확인합니다.
+4. 전환 후 제목표시줄의 장부 이름과 왼쪽 아래 현재 장부를 다시 확인합니다.
 
 **장부 → 장부 관리…**에서는 등록 목록, 기본 장부, 위치 변경, 등록 제거를 관리합니다. 목록에서 행만 선택하는 것과 **이 장부 사용**으로 연결하는 것은 다릅니다. 등록 제거는 운영 파일 삭제와 구분해서 확인하세요.
 
-![장부 관리 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/14-book-management.png)
+![장부 관리 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/14-book-management.png)
 
 ## 전체 백업 만들기
 
@@ -66,3 +66,7 @@
 - **장부 → 일부 자료로 새 장부 만들기…**: 명단·종류·문서정보·헌금 내역 등 유지할 항목을 확인해 새 장부를 만듭니다. 새 장부로 전환되므로 작업 후 이름을 확인하세요.
 
 엑셀 파일이 필요하면 **자료 → 엑셀로 내보내기…**를 사용합니다. 엑셀은 검토·전달용이며 전체 백업·복원 파일과 역할이 다릅니다.
+
+## 장부마다 색상 지정하기
+
+새 장부를 만들거나 기존 장부를 등록할 때 **장부 색상**을 선택할 수 있습니다. 이미 등록한 장부는 **장부 관리 → 장부 색상 변경…**에서 바꿉니다. 제목표시줄의 장부 이름 배경에 지정 색상이 표시되므로 여러 장부를 구분하기 쉽습니다. **투명**을 선택하면 배경색 없이 옅은 테두리만 표시됩니다.

@@ -4,20 +4,20 @@
 
 ## 성도 명단
 
-![성도 명단과 상세 영역](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/09-members.png)
+![성도 명단과 상세 영역](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/09-members.png)
 
 1. **기초정보 → 성도 명단**을 선택합니다.
 2. 검색해 목록에서 성도를 고르면 상세를 확인할 수 있습니다.
 3. 새 등록 또는 선택 항목 수정으로 편집을 엽니다.
 4. 이름·표시 이름과 필요한 연락처·주소 등의 정보를 입력하고 저장합니다.
 
-같은 이름은 표시 이름 등으로 구분해 사용하세요. 목록의 주민등록번호는 등록 여부·마스킹으로 표시될 수 있습니다. 실제 번호 입력은 해당 편집 화면에서 신중히 관리하며, 공개용 화면 캡처에는 포함하지 마세요.
+같은 이름은 표시 이름 등으로 구분해 사용하세요. 연락처와 주민번호가 비어 있으면 `-`으로 표시됩니다. 연락처가 있으면 자리 수와 구분 기호를 유지하고 끝 4자리만 보입니다(예: `xxx-xxxx-4455`). 주민번호는 숨김 상태에서 `xxxxxx-xxxxxxx`으로 표시됩니다. 개인정보 보기 기능을 사용할 때는 주변에 노출되지 않도록 확인하세요. 실제 번호 입력은 해당 편집 화면에서 신중히 관리하며, 공개용 화면 캡처에는 포함하지 마세요.
 
 이미 거래에 연결된 성도는 삭제가 제한될 수 있습니다. 중복 명단을 합칠 때는 대상과 연결 거래의 영향을 확인합니다.
 
 ## 헌금 종류
 
-![헌금 종류](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/10-income-types.png)
+![헌금 종류](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/10-income-types.png)
 
 1. **기초정보 → 헌금 종류**를 엽니다.
 2. 종류를 추가하거나 선택한 종류를 수정합니다.
@@ -28,7 +28,7 @@
 
 ## 지출 항목: 관 → 항 → 목
 
-![지출 항목 트리](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/11-expense-types.png)
+![지출 항목 트리](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/11-expense-types.png)
 
 1. **기초정보 → 지출 항목**을 엽니다.
 2. 왼쪽 트리에서 관·항·목을 펼쳐 선택합니다. 전체 펼치기/접기로 트리를 정리할 수 있습니다.
@@ -40,9 +40,9 @@
 
 ## 기관·장부 정보
 
-![장부 일반 정보](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/12-book-info.png)
+![장부 일반 정보](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/12-book-info.png)
 
-![기관 정보](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/12-institution-info.png)
+![기관 정보](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/12-institution-info.png)
 
 1. **기초정보 → 기관·장부 정보**를 엽니다.
 2. **일반 정보**에서 작성자·메모를 입력합니다.

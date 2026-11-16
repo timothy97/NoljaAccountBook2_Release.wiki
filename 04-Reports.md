@@ -5,11 +5,12 @@
 ## 헌금 집계
 
 1. **보고서·증빙 → 헌금 집계**를 선택합니다.
-2. **주간 / 월간 / 분기** 중 필요한 단위를 선택합니다.
-3. 개별 열로 볼 헌금 종류를 확인합니다.
-4. 표의 기간별 금액과 하단 종류별 합계를 확인합니다.
+2. **묶음 기준 왼쪽의 회계년도**를 선택합니다. 보관 중인 헌금 데이터가 있는 연도만 표시됩니다.
+3. **주간 / 월간 / 분기** 중 필요한 단위를 선택합니다.
+4. 개별 열로 볼 헌금 종류를 확인하고 **집계 조회**를 실행합니다.
+5. 선택한 회계년도의 기간별 금액과 종류별 합계, **회계년도 헌금 합계**를 확인합니다.
 
-![헌금 집계 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/04-statistics.png)
+![헌금 집계 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/04-statistics.png)
 
 주간은 주일~토요일 기준입니다. 개별 표시에서 제외한 종류는 기타 금액에 포함될 수 있으므로 선택한 종류와 전체 합계를 함께 확인하세요. 조건을 바꾼 뒤에는 현재 조회 상태와 완료 결과를 확인합니다.
 
@@ -22,7 +23,7 @@
 5. 이름 공개가 필요한 경우 **이름 숨김** 설정을 직접 확인합니다. 기본은 이름 숨김입니다.
 6. 완료된 내용을 검토하고 **PDF 저장**을 실행합니다.
 
-![주일 헌금 보고서](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/05-sunday-report.png)
+![주일 헌금 보고서](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/05-sunday-report.png)
 
 보고서 화면에 들어간 것만으로 PDF가 생성되지는 않습니다. 조건·자료가 바뀌면 다시 조회한 결과로 저장하세요.
 
@@ -34,7 +35,7 @@
 4. **보고서 조회**를 실행합니다.
 5. 금액과 지출 내역을 확인한 뒤 필요하면 수입 집계 첨부 옵션을 선택하고 PDF로 저장합니다.
 
-![지출 보고서와 요약 금액](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.0/06-expense-report.png)
+![지출 보고서와 요약 금액](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/06-expense-report.png)
 
 ### 요약 금액 읽기
 
@@ -43,10 +44,12 @@
 | 기간 전 누적 수지 | 보고 기간 전에 기록된 수입과 지출의 차이 |
 | 기간 수입 / 기간 지출 | 선택 기간의 각각의 합계 |
 | 기간 수지 | 기간 수입에서 기간 지출을 뺀 금액 |
-| 계산상 기말잔액 | 장부 기록으로 계산한 잔액 |
+| 계산상 기말잔액 (PDF에서는 기말 잔액) | 장부 기록으로 계산한 잔액 |
 
 **계산상 잔액은 통장·현금 실잔액을 확인하거나 대사한 값이 아닙니다.** 실제 잔액과 따로 확인하세요.
 
 선택 항목 보고는 그 범위의 지출을 보여 주므로 전체 장부의 기말잔액처럼 해석하지 않습니다. 전체 보고가 필요하면 화면의 **전체 장부 지출 조회**로 돌아갑니다. PDF는 요약·결재, 항목별 집계, 상세 내역 등을 페이지로 나눠 출력합니다.
 
 조회 실패·이전 결과 표시가 있으면 현재 조건으로 다시 조회한 뒤 출력하세요. `F5`는 해당 보고서의 재조회에 사용할 수 있습니다.
+
+PDF의 첫 페이지에는 **기말 잔액**으로 표시됩니다. 지출 상세 내역에서 지출처를 비워 둔 거래는 적요에 `지출처: 미입력`을 덧붙이지 않습니다.
