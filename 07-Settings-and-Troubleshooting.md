@@ -4,11 +4,13 @@
 
 ## 테마 바꾸기
 
-**설정 → 화면 테마**에서 **밝게 / 어둡게 / 엑셀형**을 선택합니다. 세 테마 모두 청록색 강조색을 사용하며, 선택된 메뉴 아이콘과 실행 버튼을 구분해서 보여 줍니다.
+**설정 → 화면 테마 → 밝기 모드**에서 밝게·어둡게·시스템을 선택합니다. 시스템은 Windows의 앱 모드를 따릅니다. **테마 종류**에서 기본·엑셀·잉크드·슬레이트·라피스 벨벳·파이어사이드를 선택합니다. 테마 종류를 바꿔도 밝기 모드는 유지됩니다.
 
-![어두운 테마](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/13-theme-dark.png)
+![잉크드 어두운 테마](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/13-theme-inked-dark.png)
 
-![Excel 테마](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/13-theme-excel.png)
+![파이어사이드 밝은 테마](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/13-theme-fireside-light.png)
+
+직접 만든 `.theme.json` 파일은 **테마 폴더 열기…**에서 넣습니다. 메뉴를 다시 열면 **테마 종류**에 나타납니다. [테마 파일 작성 안내](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/09-Theme-Files)
 
 ## 장부 암호와 자동 백업
 
@@ -67,10 +69,14 @@
 
 **도움말 → 사용자 매뉴얼 (웹)**을 누르면 기본 브라우저에서 이 위키가 열립니다. 인터넷 연결이 필요하며, 이 메뉴도 즐겨찾기 편집에서 추가할 수 있습니다.
 
-![배포 앱의 도움말 메뉴](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/18-help-menu.png)
+![도움말의 사용자 매뉴얼 메뉴](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/18-help-menu.png)
 
 제목표시줄 오른쪽의 **하트·개발 후원** 버튼은 프로그램 정보 창을 열고 **계좌복사**에 초점을 맞춥니다. 계좌복사는 은행명 없이 계좌번호만 클립보드에 복사합니다. 오른쪽 QR을 휴대폰 카메라로 스캔하면 송금 서비스로 이동할 수 있습니다.
 
 후원은 전적으로 자율적입니다. **등록 인원과 후원 여부에 관계없이 무료로 사용할 수 있습니다.**
 
-![프로그램 정보와 후원 QR](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/15-about.png)
+![프로그램 정보와 후원 QR](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/15-about.png)
+
+## 자금 위치의 잔액이 다를 때
+
+거래를 저장했는지, 현금함이나 통장이 지정됐는지, 거래일이 그 위치의 시작 기준일과 잔액 조회일 사이인지 확인합니다. [자금 현황 사용법](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/08-Church-Finance)

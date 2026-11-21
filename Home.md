@@ -1,12 +1,12 @@
-# 놀자장부 2026 v1.5.1 사용자 매뉴얼
+# 놀자장부 2026 v1.6.0 사용자 매뉴얼
 
 헌금과 지출을 기록하고 보고서·영수증을 만드는 순서대로 설명합니다. **처음 사용하는 분은 1장부터**, 이미 장부를 사용하는 분은 원하는 업무로 바로 이동하세요.
 
-**[v1.5.1 설치 파일](https://github.com/timothy97/NoljaAccountBook2_Release/releases/tag/v1.5.1)** · **[기능 소개](https://github.com/timothy97/NoljaAccountBook2_Release)**
+**[v1.6.0 설치 파일](https://github.com/timothy97/NoljaAccountBook2_Release/releases/tag/v1.6.0)** · **[기능 소개](https://github.com/timothy97/NoljaAccountBook2_Release)**
 
-![헌금 입력·조회 전체 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/02-income.png)
+![헌금 입력·조회 전체 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/02-income.png)
 
-모든 캡처는 v1.5.1의 실제 WPF 화면입니다. 설명용 장부의 인물·기관·금액·발행 이력은 가상이며, 실제 사용자 자료를 포함하지 않습니다.
+모든 캡처는 v1.6.0의 실제 WPF 화면입니다. 설명용 장부의 인물·기관·금액·발행 이력은 가상이며, 실제 사용자 자료를 포함하지 않습니다.
 
 ## 차례
 
@@ -21,6 +21,8 @@
 | 5 | [기부금 영수증](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/05-Donation-Receipts) | 연간 기부금 확인·가족 합산·발행·재발행 준비 |
 | 6 | [명단과 기초정보](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/06-Members-and-Categories) | 성도·헌금 종류·지출 관항목·기관 정보를 정리할 때 |
 | 7 | [설정과 문제 해결](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/07-Settings-and-Troubleshooting) | 테마·암호·단축키·실행/저장 문제를 확인할 때 |
+| 8 | [일반 수입·지출 반환·자금 현황](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/08-Church-Finance) | 장부별 재정 기능을 켜고 거래·이체를 관리할 때 |
+| 9 | [테마 파일 작성](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/09-Theme-Files) | 밝은·어두운 색상을 한 파일로 추가할 때 |
 
 ## 추천하는 첫 작업 순서
 
@@ -38,3 +40,7 @@
 - **`.nabx`**: 기간 자료 교환 파일. 가져오면 대상 장부에 자료를 추가합니다.
 
 화면 이동만으로 보고서나 영수증이 출력되지는 않습니다. 각 화면에서 조건을 확인하고 생성·저장·발행 명령을 실행하세요.
+
+## v1.6.0의 새 기능
+
+재정 기능은 장부별로 선택합니다. 테마 종류와 밝기 모드를 따로 지정하고, 창 너비에 따라 즐겨찾기 더보기를 사용합니다. [릴리스 변경 사항](https://github.com/timothy97/NoljaAccountBook2_Release/releases/tag/v1.6.0)

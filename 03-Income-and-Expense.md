@@ -11,7 +11,7 @@
 5. 금액과 필요한 비고를 입력합니다.
 6. **저장**으로 확정합니다. 계속 입력하려면 **저장 후 계속 입력**을 사용합니다.
 
-![헌금 입력 편집 영역](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/02-income-entry.png)
+![헌금 입력 편집 영역](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/02-income-entry.png)
 
 성도를 선택한 뒤 이름을 다시 입력하면 기존 선택이 해제될 수 있습니다. 신규 성도 등록은 후보 선택과 별도의 명시 동작입니다. 저장 오류가 나면 화면의 초안을 확인하고 원인을 해결한 뒤 다시 시도하세요.
 
@@ -23,11 +23,11 @@
 4. 지출처, 금액, 적요를 입력합니다.
 5. **저장** 또는 **저장 후 계속 입력**으로 확정합니다.
 
-![지출 입력 영역](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/03-expenses-entry.png)
+![지출 입력 영역](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/03-expenses-entry.png)
 
 ## 조회·검색·정렬
 
-![헌금 목록과 하단 전체 합계](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/02-income.png)
+![헌금 목록과 하단 전체 합계](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/02-income.png)
 
 - 위쪽 **기간**에서 이번 달·올해·기간 지정 등을 고릅니다. 기간은 거래일 기준입니다.
 - **빠른 찾기**로 이름·비고 등 화면의 검색 대상 정보를 찾습니다.
@@ -40,7 +40,7 @@
 ## 기존 거래 수정·삭제
 
 1. 목록에서 거래를 선택합니다.
-2. **선택 내역 수정** 또는 `Enter`/`F2`를 눌러 편집을 엽니다.
+2. 거래 행 더블클릭, **선택 내역 수정**, `Enter` 또는 `F2`로 편집을 엽니다.
 3. 내용을 바꾸고 저장합니다. 취소하려면 취소/닫기 또는 `Escape`를 사용합니다.
 4. 삭제는 선택 거래와 확인 내용을 검토한 뒤 **선택항목 삭제**를 실행합니다.
 
@@ -57,4 +57,8 @@
 
 한글 입력 중 일반 Enter는 조합 확정과 구분해야 합니다. 연속 입력은 화면의 **저장 후 계속 입력** 명령을 사용하세요.
 
-조회 화면의 **새로 입력** 버튼은 짙은 청록색으로 강조됩니다. 검색창에 흐리게 보이는 `이름·종류·비고` 등의 문구는 검색 가능한 항목을 알려주는 안내이며 실제 검색어가 아닙니다.
+조회 화면의 **새로 입력** 버튼은 선택한 테마의 강조색으로 표시됩니다. 검색창에 흐리게 보이는 `이름·종류·비고` 등의 문구는 검색 가능한 항목을 알려주는 안내이며 실제 검색어가 아닙니다.
+
+## 일반 수입과 자금 위치
+
+이자·참가비와 지출 반환은 각각의 재정 기능에서 기록합니다. 자금 현황을 켠 장부에서는 헌금·지출 편집 영역에서 현금함이나 통장을 고를 수 있습니다. [재정 기능 사용법](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/08-Church-Finance)

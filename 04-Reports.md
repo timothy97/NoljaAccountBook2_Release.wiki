@@ -10,7 +10,7 @@
 4. 개별 열로 볼 헌금 종류를 확인하고 **집계 조회**를 실행합니다.
 5. 선택한 회계년도의 기간별 금액과 종류별 합계, **회계년도 헌금 합계**를 확인합니다.
 
-![헌금 집계 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/04-statistics.png)
+![헌금 집계 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/04-statistics.png)
 
 주간은 주일~토요일 기준입니다. 개별 표시에서 제외한 종류는 기타 금액에 포함될 수 있으므로 선택한 종류와 전체 합계를 함께 확인하세요. 조건을 바꾼 뒤에는 현재 조회 상태와 완료 결과를 확인합니다.
 
@@ -23,7 +23,7 @@
 5. 이름 공개가 필요한 경우 **이름 숨김** 설정을 직접 확인합니다. 기본은 이름 숨김입니다.
 6. 완료된 내용을 검토하고 **PDF 저장**을 실행합니다.
 
-![주일 헌금 보고서](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/05-sunday-report.png)
+![주일 헌금 보고서](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/05-sunday-report.png)
 
 보고서 화면에 들어간 것만으로 PDF가 생성되지는 않습니다. 조건·자료가 바뀌면 다시 조회한 결과로 저장하세요.
 
@@ -35,7 +35,7 @@
 4. **보고서 조회**를 실행합니다.
 5. 금액과 지출 내역을 확인한 뒤 필요하면 수입 집계 첨부 옵션을 선택하고 PDF로 저장합니다.
 
-![지출 보고서와 요약 금액](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/06-expense-report.png)
+![지출 보고서와 요약 금액](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/06-expense-report.png)
 
 ### 요약 금액 읽기
 
@@ -53,3 +53,7 @@
 조회 실패·이전 결과 표시가 있으면 현재 조건으로 다시 조회한 뒤 출력하세요. `F5`는 해당 보고서의 재조회에 사용할 수 있습니다.
 
 PDF의 첫 페이지에는 **기말 잔액**으로 표시됩니다. 지출 상세 내역에서 지출처를 비워 둔 거래는 적요에 `지출처: 미입력`을 덧붙이지 않습니다.
+
+## 일반 수입과 지출 반환을 기록한 장부
+
+지출 보고서에서는 일반 수입을 별도 수입 항목으로 확인할 수 있습니다. 지출 반환은 원지출 번호가 있는 반환 내역으로 표시됩니다. 순지출을 검토할 때 원지출과 반환을 함께 확인합니다. 현금함과 통장별 잔액은 [자금 현황](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/08-Church-Finance)에서 조회합니다.

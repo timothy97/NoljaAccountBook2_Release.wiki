@@ -20,7 +20,7 @@
 6. **영수증 발행·PDF 저장**을 누르고 저장 위치를 지정합니다.
 7. 완료 안내와 **영수증 발행 이력**에서 결과를 확인합니다.
 
-![기부금 영수증과 미리보기](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/07-donation-receipt.png)
+![기부금 영수증과 미리보기](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/07-donation-receipt.png)
 
 연도·신청인 변경은 조회 조건 변경입니다. 미리보기를 보는 것만으로 발행 이력을 만들지는 않습니다. 자료가 바뀌었거나 조회 오류가 있으면 **금액 다시 조회** 후 확인하세요.
 
@@ -35,7 +35,7 @@
 
 ## 발행 이력 확인과 재발행 준비
 
-![영수증 발행 이력](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/08-receipt-history.png)
+![영수증 발행 이력](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/08-receipt-history.png)
 
 1. **보고서·증빙 → 영수증 발행 이력**을 엽니다.
 2. 발행번호·신청인·가족명으로 찾습니다.
@@ -49,3 +49,7 @@
 ## PDF 저장 중 오류가 났을 때
 
 발행 이력이 먼저 저장된 뒤 PDF 반영만 실패할 수 있습니다. 안내된 발행번호를 확인하고 발행 이력을 조회하세요. 같은 내용을 처음부터 다시 발행하면 새 이력이 추가될 수 있으므로 오류 안내를 먼저 확인합니다.
+
+## 일반 수입과 영수증
+
+일반 수입은 기부금 영수증 계산에서 제외됩니다. 헌금으로 기록한 거래가 실제로 일반 수입이면 헌금 목록에서 **일반 수입으로 변경**을 열어 해당 연도 영수증 계산액 등 영향을 검토한 뒤 확정합니다. 이미 발행한 이력은 보존됩니다. [일반 수입 사용법](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/08-Church-Finance)

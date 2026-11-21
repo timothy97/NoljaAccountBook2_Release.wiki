@@ -4,7 +4,7 @@
 
 ## 성도 명단
 
-![성도 명단과 상세 영역](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/09-members.png)
+![성도 명단과 상세 영역](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/09-members.png)
 
 1. **기초정보 → 성도 명단**을 선택합니다.
 2. 검색해 목록에서 성도를 고르면 상세를 확인할 수 있습니다.
@@ -17,7 +17,7 @@
 
 ## 헌금 종류
 
-![헌금 종류](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/10-income-types.png)
+![헌금 종류](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/10-income-types.png)
 
 1. **기초정보 → 헌금 종류**를 엽니다.
 2. 종류를 추가하거나 선택한 종류를 수정합니다.
@@ -28,7 +28,7 @@
 
 ## 지출 항목: 관 → 항 → 목
 
-![지출 항목 트리](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/11-expense-types.png)
+![지출 항목 트리](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/11-expense-types.png)
 
 1. **기초정보 → 지출 항목**을 엽니다.
 2. 왼쪽 트리에서 관·항·목을 펼쳐 선택합니다. 전체 펼치기/접기로 트리를 정리할 수 있습니다.
@@ -40,9 +40,9 @@
 
 ## 기관·장부 정보
 
-![장부 일반 정보](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/12-book-info.png)
+![장부 일반 정보](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/12-book-info.png)
 
-![기관 정보](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/12-institution-info.png)
+![기관 정보](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/12-institution-info.png)
 
 1. **기초정보 → 기관·장부 정보**를 엽니다.
 2. **일반 정보**에서 작성자·메모를 입력합니다.
@@ -50,3 +50,7 @@
 4. **정보 변경 적용**으로 저장합니다. **정보 변경 버리기**는 미반영 정보 입력만 되돌립니다.
 
 **도장 관리 · 즉시 저장** 탭의 도장 선택·해제는 즉시 저장됩니다. 일반·기관 정보의 **정보 변경 버리기**로 도장 변경을 되돌릴 수는 없습니다. 조회 오류가 보이면 **정보 다시 조회** 후 확인하고, 조회하지 못한 빈 값으로 덮어쓰지 마세요.
+
+## 자금 위치
+
+현금함과 통장은 거래의 자금 위치입니다. **설정 → 자금 위치 등록…**에서 이름과 시작 기준일, 시작 잔액을 지정합니다. 지출 관·항·목은 지출의 용도를 분류하는 데 사용합니다. [자금 현황 사용법](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/08-Church-Finance)

@@ -6,7 +6,7 @@
 
 - Windows x64 컴퓨터
 - **.NET 10 Desktop Runtime x64**: [Microsoft 공식 다운로드](https://dotnet.microsoft.com/ko-kr/download/dotnet/10.0)에서 Desktop Runtime의 Windows x64를 선택합니다.
-- [v1.5.1 설치 파일](https://github.com/timothy97/NoljaAccountBook2_Release/releases/tag/v1.5.1): `NoljaAccountBook2026_Installer.v1.5.1.exe`
+- [v1.6.0 설치 파일](https://github.com/timothy97/NoljaAccountBook2_Release/releases/tag/v1.6.0): `NoljaAccountBook2026_Installer.v1.6.0.exe`
 
 Desktop Runtime은 설치 파일에 포함되어 있지 않습니다. .NET SDK가 없는 일반 사용자도 Desktop Runtime으로 실행할 수 있습니다.
 
@@ -21,13 +21,13 @@ Desktop Runtime은 설치 파일에 포함되어 있지 않습니다. .NET SDK�
 
 등록 인원과 후원 여부에 관계없이 무료로 사용할 수 있습니다. **도움말 → 프로그램 정보**에서 사용권 전문과 제3자 라이선스를 확인할 수 있습니다. 프로그램 안에서 이 매뉴얼을 다시 열려면 **도움말 → 사용자 매뉴얼 (웹)**을 선택하세요. 기본 브라우저가 열리므로 인터넷 연결이 필요합니다.
 
-![프로그램 정보의 사용권 안내](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/15-about.png)
+![프로그램 정보의 사용권 안내](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/15-about.png)
 
-![시작 스플래시](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/00-splash.png)
+![시작 스플래시](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/00-splash.png)
 
 ## 처음 사용할 때
 
-![첫 실행의 장부 시작 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/01-start.png)
+![첫 실행의 장부 시작 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/01-start.png)
 
 ### 새로 시작하기
 
@@ -47,7 +47,7 @@ Desktop Runtime은 설치 파일에 포함되어 있지 않습니다. .NET SDK�
 
 ## 화면 읽는 법
 
-![기본 화면과 업무 메뉴](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/02-income.png)
+![기본 화면과 업무 메뉴](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/02-income.png)
 
 - **장부 표시**: 제목표시줄에 현재 장부 이름과 지정 색상이 표시됩니다. 장부 전환은 왼쪽 아래 **현재 장부** 영역에서 합니다.
 - **상단 메뉴**: 장부 / 자료 / 설정 / 도움말입니다.
@@ -61,8 +61,14 @@ Desktop Runtime은 설치 파일에 포함되어 있지 않습니다. .NET SDK�
 
 제목표시줄에서 **장부 메뉴 왼쪽의 펼침·접기 버튼**을 누르면 왼쪽 메뉴가 아이콘만 남도록 접힙니다. 접힌 아이콘에 마우스를 올리면 메뉴 이름이 표시됩니다.
 
-![왼쪽 메뉴를 접은 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/16-navigation-collapsed.png)
+![왼쪽 메뉴를 접은 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/16-navigation-collapsed.png)
 
 즐겨찾기 옆 **+ (즐겨찾기 편집)**를 누르고 원하는 기능을 체크하면 바로가기로 등록됩니다. 체크를 해제하면 제거됩니다. 등록된 목록의 끌기 손잡이를 드래그하면 순서를 바꿀 수 있고 변경한 순서도 저장됩니다. 키보드로는 등록 항목에서 Alt+위/아래를 사용할 수 있습니다.
 
-![즐겨찾기 추가·제거와 순서 편집](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/17-favorites.png)
+![즐겨찾기 추가·제거와 순서 편집](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/17-favorites.png)
+
+## 화면을 오가는 방법
+
+사이드바 접기 버튼 옆 **뒤로·앞으로**에서 방문한 화면을 오갑니다. 현재 장부를 바꾸면 방문 기록이 초기화됩니다. 즐겨찾기가 모두 들어가면 **더보기**가 숨겨지며, 좁은 창에서는 넘친 항목을 기존 순서대로 표시합니다. 상단 버튼은 장부 입력의 키보드 포커스를 가져가지 않습니다.
+
+이자·지출 반환·현금함·통장 관리는 [재정 기능 안내](https://github.com/timothy97/NoljaAccountBook2_Release/wiki/08-Church-Finance)를 참고하세요.

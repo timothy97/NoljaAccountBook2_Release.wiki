@@ -14,7 +14,7 @@
 
 ## 장부를 선택하거나 바꾸기
 
-![현재 장부가 표시된 기본 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/02-income.png)
+![현재 장부가 표시된 기본 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/02-income.png)
 
 1. 왼쪽 아래 **현재 장부** 영역을 누릅니다.
 2. 표시 이름이나 파일 경로로 검색합니다.
@@ -23,7 +23,7 @@
 
 **장부 → 장부 관리…**에서는 등록 목록, 기본 장부, 위치 변경, 등록 제거를 관리합니다. 목록에서 행만 선택하는 것과 **이 장부 사용**으로 연결하는 것은 다릅니다. 등록 제거는 운영 파일 삭제와 구분해서 확인하세요.
 
-![장부 관리 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.5.1/14-book-management.png)
+![장부 관리 화면](https://raw.githubusercontent.com/timothy97/NoljaAccountBook2_Release/main/assets/v1.6.0/14-book-management.png)
 
 ## 전체 백업 만들기
 
@@ -70,3 +70,7 @@
 ## 장부마다 색상 지정하기
 
 새 장부를 만들거나 기존 장부를 등록할 때 **장부 색상**을 선택할 수 있습니다. 이미 등록한 장부는 **장부 관리 → 장부 색상 변경…**에서 바꿉니다. 제목표시줄의 장부 이름 배경에 지정 색상이 표시되므로 여러 장부를 구분하기 쉽습니다. **투명**을 선택하면 배경색 없이 옅은 테두리만 표시됩니다.
+
+## 이전 버전의 전체 장부 변환
+
+**장부 → 새 장부 만들기… → 이전 장부(.nabx)로 새 장부 만들기**를 선택합니다. 이전 장부 파일을 고르고 새 운영 장부의 이름과 위치를 정합니다. 기존 파일은 보존되며, 변환 결과에서 거래·기관 정보·직인을 확인한 뒤 새 `.nabdb`를 사용합니다.
